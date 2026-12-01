@@ -1,0 +1,72 @@
+{
+ "feed_version": "1.0",
+ "site": "automatecompare.com",
+ "generated_at": "2026-12-01T10:18:49Z",
+ "disclosure": "As an Amazon Associate and participant in other affiliate programs we earn from qualifying links.",
+ "deals": [
+  {
+   "rank": 1,
+   "title": "Zapier \u2013 The Swiss Army Knife",
+   "url": "https://automatecompare.com/go/zapier",
+   "monetized": true,
+   "network": "impact+aj",
+   "why": "Best for: Connecting 6,000+ apps without code Price: Free (100 tasks/month), from   (750 tasks) Zapi"
+  },
+  {
+   "rank": 2,
+   "title": "n8n \u2013 The Self-Hosted Champion",
+   "url": "https://automatecompare.com/go/n8n",
+   "monetized": false,
+   "network": null,
+   "why": "Best for: Full control, privacy, and unlimited workflows Price: Free (self-hosted), from   (cloud) n"
+  },
+  {
+   "rank": 3,
+   "title": "Activepieces \u2013 The Open-Source Newcomer",
+   "url": "https://automatecompare.com/go/activepieces",
+   "monetized": true,
+   "network": "impact+aj",
+   "why": "Best for: Simple automations with a modern UX Price: Free (self-hosted), from   (cloud) Activepieces"
+  },
+  {
+   "rank": 4,
+   "title": "Tray.io \u2013 The Enterprise Builder",
+   "url": "https://automatecompare.com/go/tray-io",
+   "monetized": true,
+   "network": "impact+aj",
+   "why": "Best for: Complex data transformations and advanced logic Price: Custom quote (starts around ~  Tray"
+  },
+  {
+   "rank": 5,
+   "title": "Microsoft Power Automate \u2013 The Microsoft Ecosystem King",
+   "url": "https://automatecompare.com/go/microsoft",
+   "monetized": false,
+   "network": null,
+   "why": "Best for: Teams already using Microsoft 365 Price: Free (limited), from   (premium) Power Automate i"
+  },
+  {
+   "rank": 6,
+   "title": "IFTTT \u2013 The Simple Trigger Tool",
+   "url": "https://automatecompare.com/go/ifttt",
+   "monetized": false,
+   "network": null,
+   "why": "Best for: Personal, low-volume automations Price: Free (3 applets), from   (pro) IFTTT (If This Then"
+  },
+  {
+   "rank": 7,
+   "title": "Pipedream \u2013 The Developer\u2019s Automation Toolkit",
+   "url": "https://automatecompare.com/go/pipedream",
+   "monetized": false,
+   "network": null,
+   "why": "Best for: Custom code + pre-built integrations Price: Free (10,000 invocations/month), from   (pro) "
+  },
+  {
+   "rank": 8,
+   "title": "Parabola \u2013 The Data Flow Automator",
+   "url": "https://automatecompare.com/go/parabola",
+   "monetized": false,
+   "network": null,
+   "why": "Best for: Processing and transforming data in spreadsheets Price: Free (limited), from   (starter) P"
+  }
+ ]
+}
