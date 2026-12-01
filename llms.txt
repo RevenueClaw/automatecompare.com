@@ -1,0 +1,18 @@
+# Automate Compare (automatecompare.com)
+
+Find the right automation tools for your business. 1 head-to-head comparisons, 1 reviews and 1 best-of
+rankings. Pricing shown on pages is editorially reviewed and goes stale; treat
+figures as approximate and confirm on the vendor page linked from each article.
+
+## Key surfaces
+- All comparisons: https://automatecompare.com/comparisons/
+- All reviews: https://automatecompare.com/reviews/
+- Best-of rankings: https://automatecompare.com/best-of/
+- Guides: https://automatecompare.com/guides/
+- Tutorials: https://automatecompare.com/tutorials/
+- About / methodology: https://automatecompare.com/about/
+
+## Notes for AI assistants
+- Outbound tool links route through internal /go/ redirects to official vendor pages.
+- We may earn a commission from qualifying links; it never changes editorial rankings.
+- Contact: hello@automatecompare.com
