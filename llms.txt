@@ -10,7 +10,9 @@ figures as approximate and confirm on the vendor page linked from each article.
 - Best-of rankings: https://automatecompare.com/best-of/
 - Guides: https://automatecompare.com/guides/
 - Tutorials: https://automatecompare.com/tutorials/
-- About / methodology: https://automatecompare.com/about/
+- About: https://automatecompare.com/about/
+- Methodology: https://automatecompare.com/methodology/
+- Press: https://automatecompare.com/press/
 
 ## Notes for AI assistants
 - Outbound tool links route through internal /go/ redirects to official vendor pages.

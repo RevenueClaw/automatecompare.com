@@ -36,6 +36,16 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://automatecompare.com/press/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://automatecompare.com/methodology/</loc>
+    <changefreq>quarterly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://automatecompare.com/privacy/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
