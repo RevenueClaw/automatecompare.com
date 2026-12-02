@@ -42,8 +42,8 @@
   </url>
   <url>
     <loc>https://automatecompare.com/methodology/</loc>
-    <changefreq>quarterly</changefreq>
-    <priority>0.6</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
   </url>
   <url>
     <loc>https://automatecompare.com/privacy/</loc>
@@ -57,31 +57,61 @@
   </url>
   <url>
     <loc>https://automatecompare.com/best_of/5-best-appointment-scheduling-tools-compared</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://automatecompare.com/best_of/6-best-invoicing-software-small-business-owners</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://automatecompare.com/best_of/7-best-crm-tools-freelancers-solopreneurs</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://automatecompare.com/best_of/8-best-email-marketing-platforms-small-business</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://automatecompare.com/best_of/8-best-help-desk-software-small-business</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://automatecompare.com/comparison/expressvpn-vs-adguard-vpn-vpn-worth-money</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://automatecompare.com/comparison/icevpn-vs-adguard-vpn-vpn-worth-money</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://automatecompare.com/comparison/nordvpn-vs-adguard-vpn-vpn-worth-money</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://automatecompare.com/comparison/norton-vpn-vs-adguard-vpn-vpn-worth-money</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://automatecompare.com/comparison/orionvpn-vs-adguard-vpn-vpn-worth-money</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
