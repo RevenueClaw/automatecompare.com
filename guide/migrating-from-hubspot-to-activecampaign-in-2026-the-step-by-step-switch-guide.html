@@ -204,7 +204,7 @@
 <input type="number" id="rcalc-guide-migrating-from-hubspot-to-activecampaign-i-overage" min="0" step="0.001" inputmode="decimal">
 <button type="button" id="rcalc-guide-migrating-from-hubspot-to-activecampaign-i-btn" style="display:block;margin-top:12px;padding:8px 16px;border:0;border-radius:6px;background:#2563eb;color:#fff;font-size:1em;cursor:pointer">Estimate</button>
 <div class="rc-calc-out" id="rcalc-guide-migrating-from-hubspot-to-activecampaign-i-out" aria-live="polite">Enter your usage, then Estimate.</div>
-<a class="cta-btn" href="https://hubspot.sjv.io/revenueclaw?subId1=automatecompare&subId2=migratingfromhubspottoactivecampaignin20" rel="nofollow sponsored" style="margin-top:14px;display:inline-block">See current pricing →</a>
+
 <script>
 (function(){
 var $=function(id){return document.getElementById(id)};
@@ -234,8 +234,8 @@ fetch('https://chipradar.io/api/affiliate/subscribe',{method:'POST',headers:{'Co
 .then(function(r){return r.json();}).then(function(j){n.textContent=j&&j.success?'✅ breakdown + alerts on the way — check your inbox':'⚠ '+((j&&j.message)||'try again');}).catch(function(){n.textContent='⚠ network error';});});});})();
 </script></div>
 <h2 id="before-you-switch-prep-checklist">Before You Switch: Prep Checklist</h2>
-<p>Export everything before you touch anything: contacts with custom fields and tags (HubSpot exports CSV from Contacts), deals and pipelines (if you use Sales Hub), lists, templates, and every workflow - screenshot the automation logic because no import carries it over. Note your current plan renewal date: <a href="https://hubspot.sjv.io/revenueclaw?subId1=automatecompare&subId2=migratingfromhubspottoactivecampaignin20" rel="nofollow sponsored">HubSpot</a> runs on subscriptions with no promo pricing, so there is no discount left on the table - you are free to leave whenever.</p>
-<p>Map your <a href="https://hubspot.sjv.io/revenueclaw?subId1=automatecompare&subId2=migratingfromhubspottoactivecampaignin20" rel="nofollow sponsored">HubSpot</a> properties to ActiveCampaign fields before import. ActiveCampaign's Starter plan ($15/mo for 1,000 contacts, billed yearly) prices by contact count, and <a href="https://hubspot.sjv.io/revenueclaw?subId1=automatecompare&subId2=migratingfromhubspottoactivecampaignin20" rel="nofollow sponsored">HubSpot</a> Starter is $20/mo flat for the same list - both scale with your database, so clean out unsubscribes and dead contacts first. Your bill follows your contact count on both platforms.</p>
+<p>Export everything before you touch anything: contacts with custom fields and tags (HubSpot exports CSV from Contacts), deals and pipelines (if you use Sales Hub), lists, templates, and every workflow - screenshot the automation logic because no import carries it over. Note your current plan renewal date: HubSpot runs on subscriptions with no promo pricing, so there is no discount left on the table - you are free to leave whenever.</p>
+<p>Map your HubSpot properties to ActiveCampaign fields before import. ActiveCampaign's Starter plan ($15/mo for 1,000 contacts, billed yearly) prices by contact count, and HubSpot Starter is $20/mo flat for the same list - both scale with your database, so clean out unsubscribes and dead contacts first. Your bill follows your contact count on both platforms.</p>
 <h2 id="the-step-by-step-migration">The Step-by-Step Migration</h2>
 <p><strong>1. Export from HubSpot.</strong> Contacts > Export (CSV, include list memberships and lifecycle stage). Export deals separately if you use the CRM side.</p>
 <p><strong>2. Clean the data.</strong> Dedupe emails, merge tags into a simple tag scheme - ActiveCampaign tags power its automation builder, so a messy tag import will haunt every workflow you build.</p>
