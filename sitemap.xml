@@ -110,6 +110,30 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://automatecompare.com/comparison/nordvpn-vs-adguard-vpn</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://automatecompare.com/comparison/nordvpn-vs-expressvpn</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://automatecompare.com/comparison/nordvpn-vs-icevpn</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://automatecompare.com/comparison/nordvpn-vs-orionvpn</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://automatecompare.com/comparison/nordvpn-vs-surfshark-automation-agencies</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
@@ -122,6 +146,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://automatecompare.com/comparison/nordvpn-vs-surfshark</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://automatecompare.com/comparison/parallels-vs-virtualbox-automation-testing-on-mac</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
@@ -129,6 +159,18 @@
   </url>
   <url>
     <loc>https://automatecompare.com/comparison/siteground-vs-inmotion-hosting-saas-landing-pages</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://automatecompare.com/comparison/surfshark-vs-expressvpn</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://automatecompare.com/comparison/surfshark-vs-nordpass</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
