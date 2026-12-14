@@ -92,6 +92,18 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://automatecompare.com/comparison/nordvpn-vs-expressvpn</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://automatecompare.com/comparison/nordvpn-vs-surfshark</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://automatecompare.com/comparison/kinsta-vs-inmotion-hosting-hosting-client-projects</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
@@ -116,12 +128,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://automatecompare.com/comparison/nordvpn-vs-expressvpn</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://automatecompare.com/comparison/nordvpn-vs-icevpn</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
@@ -129,12 +135,6 @@
   </url>
   <url>
     <loc>https://automatecompare.com/comparison/nordvpn-vs-orionvpn</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://automatecompare.com/comparison/nordvpn-vs-surfshark</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
