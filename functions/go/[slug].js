@@ -20,10 +20,6 @@ const MERCHANTS = {
     "k": "subId2",
     "u": "https://airparser.com?via=Wb49JIibVPHU&subId1=automatecompare"
   },
-  "docparser": {
-    "k": "subId2",
-    "u": "https://docparser.com/?ref=nvlye&subId1=automatecompare"
-  },
   "airtable": {
     "k": "subId2",
     "u": "https://airtable.com/?subId1=automatecompare"
@@ -48,6 +44,14 @@ const MERCHANTS = {
     "k": "subId2",
     "u": "https://coda.io/?subId1=automatecompare"
   },
+  "democreator": {
+    "k": "sid2",
+    "u": "https://www.dpbolvw.net/click-101934436-14503690?sid1=automatecompare"
+  },
+  "docparser": {
+    "k": "subId2",
+    "u": "https://docparser.com/?ref=nvlye&subId1=automatecompare"
+  },
   "drip": {
     "k": "subId2",
     "u": "https://www.drip.com/?subId1=automatecompare"
@@ -55,6 +59,10 @@ const MERCHANTS = {
   "expressvpn": {
     "k": "subId2",
     "u": "https://go.expressvpn.com/c/7203256/1330033/16063?subId1=automatecompare"
+  },
+  "filmora": {
+    "k": "sid2",
+    "u": "https://www.jdoqocy.com/click-101934436-11245643?sid1=automatecompare"
   },
   "hubspot": {
     "k": "subId2",
@@ -112,6 +120,10 @@ const MERCHANTS = {
     "k": "subId2",
     "u": "https://www.partnero.com?aff=FzoOyIXL1UC0&subId1=automatecompare"
   },
+  "pdfelement": {
+    "k": "sid2",
+    "u": "https://www.jdoqocy.com/click-101934436-11245626?sid1=automatecompare"
+  },
   "pipedream": {
     "k": "subId2",
     "u": "https://pipedream.com/?subId1=automatecompare"
@@ -139,6 +151,10 @@ const MERCHANTS = {
   "winzip": {
     "k": "subId2",
     "u": "https://winzip.sjv.io/c/7203256/1731378/20120?subId1=automatecompare"
+  },
+  "wondershare": {
+    "k": "sid2",
+    "u": "https://www.anrdoezrs.net/click-101934436-10890849?sid1=automatecompare"
   },
   "zapier": {
     "k": "subId2",
