@@ -16,6 +16,10 @@ const MERCHANTS = {
     "k": "subId2",
     "u": "https://adguard.sjv.io/c/7203256/3824000/49891?subId1=automatecompare"
   },
+  "airparser": {
+    "k": "subId2",
+    "u": "https://airparser.com?via=Wb49JIibVPHU&subId1=automatecompare"
+  },
   "airtable": {
     "k": "subId2",
     "u": "https://airtable.com/?subId1=automatecompare"
@@ -99,6 +103,10 @@ const MERCHANTS = {
   "parallels": {
     "k": "subId2",
     "u": "https://parallels.sjv.io/c/7203256/1081277/13842?subId1=automatecompare"
+  },
+  "partnero": {
+    "k": "subId2",
+    "u": "https://www.partnero.com?aff=FzoOyIXL1UC0&subId1=automatecompare"
   },
   "pipedream": {
     "k": "subId2",
