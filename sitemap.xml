@@ -56,36 +56,6 @@
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://automatecompare.com/best_of/5-best-appointment-scheduling-tools-compared</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://automatecompare.com/best_of/6-best-invoicing-software-small-business-owners</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://automatecompare.com/best_of/7-best-crm-tools-freelancers-solopreneurs</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://automatecompare.com/best_of/8-best-email-marketing-platforms-small-business</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://automatecompare.com/best_of/8-best-help-desk-software-small-business</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://automatecompare.com/review/airparser-review-2026-ai-document-parsing</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
@@ -692,6 +662,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://automatecompare.com/best_of/8-best-help-desk-software-small-business</loc>
+    <lastmod>2026-09-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://automatecompare.com/tutorial/connect-crm-email-marketing-seamless-lead-nurturing</loc>
     <lastmod>2026-09-13</lastmod>
     <changefreq>monthly</changefreq>
@@ -760,6 +736,30 @@
   <url>
     <loc>https://automatecompare.com/comparison/hubspot-vs-activecampaign-small-business-email-marketing</loc>
     <lastmod>2026-08-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://automatecompare.com/best_of/5-best-appointment-scheduling-tools-compared</loc>
+    <lastmod>2026-08-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://automatecompare.com/best_of/6-best-invoicing-software-small-business-owners</loc>
+    <lastmod>2026-08-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://automatecompare.com/best_of/7-best-crm-tools-freelancers-solopreneurs</loc>
+    <lastmod>2026-08-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://automatecompare.com/best_of/8-best-email-marketing-platforms-small-business</loc>
+    <lastmod>2026-08-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
