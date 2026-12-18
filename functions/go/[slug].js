@@ -26,7 +26,7 @@ const MERCHANTS = {
   },
   "bluehost-basic": {
     "k": "subId2",
-    "u": "https://www.bluehost.com/?subId1=automatecompare"
+    "u": "https://bluehost.sjv.io/c/7203256/795082/11352?subId1=automatecompare"
   },
   "calcom": {
     "k": "subId2",
@@ -90,7 +90,7 @@ const MERCHANTS = {
   },
   "makeintegromat": {
     "k": "subId2",
-    "u": "https://www.make.com/?subId1=automatecompare"
+    "u": "https://www.make.com/en/register?pc=shaynesailab&subId1=automatecompare"
   },
   "n8n": {
     "k": "subId2",
