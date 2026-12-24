@@ -38,7 +38,7 @@ const MERCHANTS = {
   },
   "clickup": {
     "k": "subId2",
-    "u": "https://clickup.com/?fp_ref=revenueclaw&subId1=automatecompare"
+    "u": "https://clickup.com/pricing/?fp_ref=revenueclaw&subId1=automatecompare"
   },
   "coda": {
     "k": "subId2",
@@ -50,7 +50,7 @@ const MERCHANTS = {
   },
   "docparser": {
     "k": "subId2",
-    "u": "https://docparser.com/?ref=nvlye&subId1=automatecompare"
+    "u": "https://docparser.com/pricing/?ref=nvlye&subId1=automatecompare"
   },
   "drip": {
     "k": "subId2",
@@ -82,7 +82,7 @@ const MERCHANTS = {
   },
   "jasper": {
     "k": "subId2",
-    "u": "https://jasper.ai/?ref=revenueclaw&subId1=automatecompare"
+    "u": "https://www.jasper.ai/pricing?ref=revenueclaw&subId1=automatecompare"
   },
   "kit": {
     "k": "subId2",
@@ -90,7 +90,7 @@ const MERCHANTS = {
   },
   "mailerlite": {
     "k": "subId2",
-    "u": "https://www.mailerlite.com/?linkId=lp_773897&sourceId=revenue-claw&tenantId=mailerlite&subId1=automatecompare"
+    "u": "https://www.mailerlite.com/pricing?linkId=lp_773897&sourceId=revenue-claw&tenantId=mailerlite&subId1=automatecompare"
   },
   "make": {
     "k": "subId2",
@@ -174,7 +174,7 @@ const MERCHANTS = {
   },
   "writesonic": {
     "k": "subId2",
-    "u": "https://writesonic.com/?ref=revenueclaw&subId1=automatecompare"
+    "u": "https://writesonic.com/pricing?ref=revenueclaw&subId1=automatecompare"
   },
   "zapier": {
     "k": "subId2",
