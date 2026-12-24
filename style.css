@@ -1206,3 +1206,9 @@ td .ra1-badge { white-space: normal; }
     .hub-cards { grid-template-columns: 1fr; }
     .hub-hero { flex-direction: column; align-items: flex-start; gap: 16px; }
 }
+
+
+/* site=automatecompare — ops/business: serif headings, soft cards */
+.site-automatecompare{font-family:'Source Sans 3',system-ui,sans-serif;}
+.site-automatecompare h1,.site-automatecompare h2,.site-automatecompare h3{font-family:'Source Serif 4',Georgia,'Times New Roman',serif;letter-spacing:0;}
+.site-automatecompare .verdict-table-wrap{border-radius:14px;border:1px solid #ddd6fe;padding:22px 22px 8px;background:#faf8ff;}
