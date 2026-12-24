@@ -76,6 +76,10 @@ const MERCHANTS = {
     "k": "subId2",
     "u": "https://partners.inmotionhosting.com/c/7203256/260033/4222?p_prod=any&subId1=automatecompare"
   },
+  "jasper": {
+    "k": "subId2",
+    "u": "https://jasper.ai/?ref=revenueclaw&subId1=automatecompare"
+  },
   "kit": {
     "k": "subId2",
     "u": "https://kit.com/?subId1=automatecompare"
@@ -95,6 +99,10 @@ const MERCHANTS = {
   "n8n": {
     "k": "subId2",
     "u": "https://n8n.io/?subId1=automatecompare"
+  },
+  "namecheap": {
+    "k": "subId2",
+    "u": "https://namecheap.pxf.io/c/7203256/386170/5618?subId1=automatecompare"
   },
   "nordvpn": {
     "k": "subId2",
@@ -140,6 +148,10 @@ const MERCHANTS = {
     "k": "subId2",
     "u": "https://square.com/?subId1=automatecompare"
   },
+  "stacksocial": {
+    "k": "subId2",
+    "u": "https://stacksocial.sjv.io/c/7203256/1168624/14766?subId1=automatecompare"
+  },
   "stripe": {
     "k": "subId2",
     "u": "https://stripe.com/?subId1=automatecompare"
@@ -155,6 +167,10 @@ const MERCHANTS = {
   "wondershare": {
     "k": "sid2",
     "u": "https://www.anrdoezrs.net/click-101934436-10890849?sid1=automatecompare"
+  },
+  "writesonic": {
+    "k": "subId2",
+    "u": "https://writesonic.com/?ref=revenueclaw&subId1=automatecompare"
   },
   "zapier": {
     "k": "subId2",
