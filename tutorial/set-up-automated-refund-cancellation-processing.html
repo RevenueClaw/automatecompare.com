@@ -13,7 +13,7 @@
     <meta name="keywords" content="refund automation, cancellation processing, billing operations, subscription cancellation automation, refund workflow, Stripe Billing, Chargebee, Paddle">
         <meta name="impact-site-verification" value="72e78125-83d8-4a51-b7db-e3ad7e2be67b">
     <link rel="canonical" href="https://automatecompare.com/tutorial/set-up-automated-refund-cancellation-processing">
-    <link rel="stylesheet" href="/style.css?v=355cd92ebd">
+    <link rel="stylesheet" href="/style.css?v=e6740bae99">
     <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
@@ -134,15 +134,17 @@
     How to Set Up Automated Refund and...
 </nav>
         <header class="article-header">
+            <span class="ac-eyebrow">Tutorial</span>
             <h1>How to Set Up Automated Refund and Cancellation Processing (2027 Tutorial)</h1>
             <div class="meta-row">
                 <span class="badge badge-tutorial">Tutorial</span>
                 <time datetime="2026-10-26">October 26, 2026</time>
                 <span>·</span>
                 <span class="reading-time">7 min read</span>
-                <span class="affiliate-tag">🔄 Affiliate Links</span>
+                <span class="affiliate-tag">Affiliate Links</span>
             </div>
         </header>
+        <div class="ac-summary-card"><div class="ac-sum-head">Workflow summary</div><p>How to Set Up Automated Refund and Cancellation Processing (2027 Tutorial) Refunds are only half the cash-flow battle — your invoicing stack matters too, and our best invoicing...</p></div>
 
         <div class="body-content">
             
@@ -180,7 +182,7 @@
 <p>This step also catches the fraud case: someone requesting a refund for an account they don't own. A lookup against the billing record plus a confirmation email to the address on file handles most of it.</p>
 <h3 id="step-3-apply-the-policy-engine">Step 3: Apply the policy engine</h3>
 <p>This is where the rules live. A typical decision table looks like this:</p>
-<table class="price-table">
+<div class="table-wrap"><table class="price-table">
 <thead><tr><th>Condition</th><th>Action</th></tr></thead>
 <tbody>
 <tr><td>Request within 14 days, standard plan</td><td>Full refund, auto-approve</td></tr>
@@ -191,7 +193,7 @@
 <tr><td>Chargeback already filed</td><td>Do not refund; route to disputes</td></tr>
 <tr><td>Third refund in 12 months</td><td>Escalate to owner</td></tr>
 </tbody>
-</table>
+</table></div>
 <p>Encode this in your workflow engine as filters and branches. If you're on a platform with native cancellation flows, some of it lives there instead.</p>
 <h3 id="step-4-execute-the-refund">Step 4: Execute the refund</h3>
 <p>The refund call goes to your payment gateway. In Stripe that's a refund against the charge or payment intent; in Chargebee and Recurly it's a credit note plus a refund or credit; in Paddle the merchant of record handles it for you.</p>
