@@ -76,6 +76,10 @@ const MERCHANTS = {
     "k": "subId2",
     "u": "https://partners.inmotionhosting.com/c/7203256/260033/4222?p_prod=any&subId1=automatecompare"
   },
+  "intego": {
+    "k": "sid2",
+    "u": "https://www.dpbolvw.net/click-101934436-15733644?sid1=automatecompare"
+  },
   "jasper": {
     "k": "subId2",
     "u": "https://jasper.ai/?ref=revenueclaw&subId1=automatecompare"
