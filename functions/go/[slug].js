@@ -44,6 +44,10 @@ const MERCHANTS = {
     "k": "subId2",
     "u": "https://coda.io/?subId1=automatecompare"
   },
+  "convertkit": {
+    "k": "subId2",
+    "u": "https://convertkit.com/pricing?ref=revenueclaw&subId1=automatecompare"
+  },
   "democreator": {
     "k": "sid2",
     "u": "https://www.dpbolvw.net/click-101934436-14503690?sid1=automatecompare"
@@ -80,9 +84,17 @@ const MERCHANTS = {
     "k": "sid2",
     "u": "https://www.dpbolvw.net/click-101934436-15733644?sid1=automatecompare"
   },
+  "intercom": {
+    "k": "subId2",
+    "u": "https://www.intercom.com/pricing?via=revenueclaw&subId1=automatecompare"
+  },
   "jasper": {
     "k": "subId2",
     "u": "https://www.jasper.ai/pricing?ref=revenueclaw&subId1=automatecompare"
+  },
+  "jotform": {
+    "k": "subId2",
+    "u": "https://www.jotform.com/pricing/?partner=revenueclaw&subId1=automatecompare"
   },
   "kit": {
     "k": "subId2",
@@ -99,6 +111,10 @@ const MERCHANTS = {
   "makeintegromat": {
     "k": "subId2",
     "u": "https://www.make.com/en/register?pc=shaynesailab&subId1=automatecompare"
+  },
+  "moosend": {
+    "k": "subId2",
+    "u": "https://moosend.com/pricing/?ref=revenueclaw&subId1=automatecompare"
   },
   "n8n": {
     "k": "subId2",
@@ -164,6 +180,10 @@ const MERCHANTS = {
     "k": "sid2",
     "u": "https://www.anrdoezrs.net/click-101934436-17288954-1778534092000?sid1=automatecompare"
   },
+  "tidio": {
+    "k": "subId2",
+    "u": "https://www.tidio.com/pricing/?ref=revenueclaw&subId1=automatecompare"
+  },
   "winzip": {
     "k": "subId2",
     "u": "https://winzip.sjv.io/c/7203256/1731378/20120?subId1=automatecompare"
@@ -179,6 +199,10 @@ const MERCHANTS = {
   "zapier": {
     "k": "subId2",
     "u": "https://zapier.com/?subId1=automatecompare"
+  },
+  "zendesk": {
+    "k": "subId2",
+    "u": "https://www.zendesk.com/?ref=revenueclaw&subId1=automatecompare"
   },
   "zoho-one": {
     "k": "subId2",
